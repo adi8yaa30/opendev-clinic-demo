@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f1d3d'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23c2a24c'%3EL%3C/text%3E%3C/svg%3E" />
-  <link rel="stylesheet" href="styles.css?v=5" />
+  <link rel="stylesheet" href="styles.css?v=6" />
   <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}.sr-word{opacity:1!important}</style></noscript>
 </head>
 <body>
@@ -219,41 +219,72 @@
       </div>
 
       <div class="why__grid">
-        <div class="accordion" id="whyAccordion" data-reveal>
-          <div class="acc__item is-open">
-            <button class="acc__head"><span class="acc__no">01</span><span class="acc__title">Patient-Centered Care</span></button>
-            <div class="acc__body"><p>We listen first. Every plan is built around your goals, comfort and budget.</p></div>
-          </div>
-          <div class="acc__item">
-            <button class="acc__head"><span class="acc__no">02</span><span class="acc__title">Advanced Technology &amp; Expertise</span></button>
-            <div class="acc__body"><p>Intraoral scanners and digital smile design ensure precise, comfortable, long-lasting results delivered by skilled specialists.</p></div>
-          </div>
-          <div class="acc__item">
-            <button class="acc__head"><span class="acc__no">03</span><span class="acc__title">Friendly, Welcoming Environment</span></button>
-            <div class="acc__body"><p>A calm, gentle clinic experience — especially reassuring for nervous patients and children.</p></div>
-          </div>
-          <div class="acc__item">
-            <button class="acc__head"><span class="acc__no">04</span><span class="acc__title">Compassionate Care</span></button>
-            <div class="acc__body"><p>We treat every patient with kindness and attentive support, keeping you comfortable throughout.</p></div>
-          </div>
-          <div class="acc__item">
-            <button class="acc__head"><span class="acc__no">05</span><span class="acc__title">Experienced &amp; Caring Team</span></button>
-            <div class="acc__body"><p>Led by experienced specialists, our team combines expertise with a warm, gentle approach.</p></div>
-          </div>
+        <div class="feats" id="whyFeatures" role="tablist" aria-label="Why patients choose us" data-reveal>
+          <button class="feat is-active" type="button" role="tab" aria-selected="true" aria-controls="whySlides" data-index="0">
+            <span class="feat__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7.5" r="3.5"/><path d="M5 20.5a7 7 0 0 1 14 0"/></svg></span>
+            <span class="feat__text">
+              <span class="feat__top"><span class="feat__no">01</span><span class="feat__title">Patient-Centered Care</span></span>
+              <span class="feat__desc">We listen first. Every plan is built around your goals, comfort and budget.</span>
+            </span>
+            <span class="feat__progress" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="feat" type="button" role="tab" aria-selected="false" aria-controls="whySlides" data-index="1">
+            <span class="feat__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="7" width="10" height="10" rx="2"/><path d="M10 3v4M14 3v4M10 17v4M14 17v4M3 10h4M3 14h4M17 10h4M17 14h4"/></svg></span>
+            <span class="feat__text">
+              <span class="feat__top"><span class="feat__no">02</span><span class="feat__title">Advanced Technology &amp; Expertise</span></span>
+              <span class="feat__desc">Intraoral scanners and digital smile design deliver precise, comfortable, long-lasting results.</span>
+            </span>
+            <span class="feat__progress" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="feat" type="button" role="tab" aria-selected="false" aria-controls="whySlides" data-index="2">
+            <span class="feat__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14.5s1.4 2 4 2 4-2 4-2"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></span>
+            <span class="feat__text">
+              <span class="feat__top"><span class="feat__no">03</span><span class="feat__title">Friendly, Welcoming Environment</span></span>
+              <span class="feat__desc">A calm, bright clinic — especially reassuring for nervous patients and children.</span>
+            </span>
+            <span class="feat__progress" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="feat" type="button" role="tab" aria-selected="false" aria-controls="whySlides" data-index="3">
+            <span class="feat__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M19.2 7.4c-1.5-1.8-4.1-2-5.7-.4L12 8.6l-1.5-1.6C8.9 5.4 6.3 5.6 4.8 7.4c-1.6 1.9-1 4.7 1 6.5l6.2 5.6 6.2-5.6c2-1.8 2.6-4.6 1-6.5Z"/></svg></span>
+            <span class="feat__text">
+              <span class="feat__top"><span class="feat__no">04</span><span class="feat__title">Compassionate Care</span></span>
+              <span class="feat__desc">We treat every patient with kindness and attentive support from start to finish.</span>
+            </span>
+            <span class="feat__progress" aria-hidden="true"><i></i></span>
+          </button>
+          <button class="feat" type="button" role="tab" aria-selected="false" aria-controls="whySlides" data-index="4">
+            <span class="feat__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3"/><path d="M3.5 19.5a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9" r="2.4"/><path d="M15.5 14.2a4.5 4.5 0 0 1 5.5 4.3"/></svg></span>
+            <span class="feat__text">
+              <span class="feat__top"><span class="feat__no">05</span><span class="feat__title">Experienced &amp; Caring Team</span></span>
+              <span class="feat__desc">Skilled specialists who combine years of expertise with a warm, gentle approach.</span>
+            </span>
+            <span class="feat__progress" aria-hidden="true"><i></i></span>
+          </button>
         </div>
 
         <div class="why__media" data-reveal>
-          <img loading="lazy" decoding="async" src="assets/img/why-choose-us-image.jpg" alt="Dentist" />
-          <div class="why__badge">
-            <span class="why__badge-label">Trusted by</span>
-            <span class="why__badge-num">20k+</span>
-            <div class="why__badge-row">
-              <div class="avatars avatars--sm">
-                <img loading="lazy" decoding="async" src="assets/img/marvin-mckinney-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
-                <img loading="lazy" decoding="async" src="assets/img/miachel-h-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
-                <img loading="lazy" decoding="async" src="assets/img/esther-k-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
+          <div class="why__chip">
+            <span class="why__chip-icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.4-3 7.5-7 8.9C8 18.5 5 15.4 5 11V6l7-3Z"/><path d="M9 11.8l2 2 4-4.2"/></svg></span>
+            <span><b>Certified Specialists</b><small>Board-certified dentists</small></span>
+          </div>
+          <div class="why__frame" id="whySlides" aria-live="polite">
+            <img class="why__slide is-active" loading="lazy" decoding="async" src="assets/img/why-choose-us-image.jpg" alt="Smiling dentist giving a thumbs up" />
+            <img class="why__slide" loading="lazy" decoding="async" src="assets/img/wisdom-tooth-surgery-image.jpg" alt="Dental surgeon working with magnifying loupes" />
+            <img class="why__slide" loading="lazy" decoding="async" src="assets/img/exceptional-dentist-for-you-image.jpg" alt="Cheerful dentist in a bright treatment room" />
+            <img class="why__slide" loading="lazy" decoding="async" src="assets/img/myofunctional-therapy-image.jpg" alt="Dental team gently treating a young patient" />
+            <img class="why__slide" loading="lazy" decoding="async" src="assets/img/your-smile-deserves-expert-care-image.jpg" alt="Dentist examining a patient" />
+            <span class="why__counter"><b id="whyCurrent">01</b> / 05</span>
+            <div class="why__badge">
+              <span class="why__badge-label">Trusted by</span>
+              <span class="why__badge-num">20k+</span>
+              <div class="why__badge-row">
+                <div class="avatars avatars--sm">
+                  <img loading="lazy" decoding="async" src="assets/img/marvin-mckinney-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
+                  <img loading="lazy" decoding="async" src="assets/img/miachel-h-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
+                  <img loading="lazy" decoding="async" src="assets/img/esther-k-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
+                </div>
+                <span>Happy Patients</span>
               </div>
-              <span>Happy Patients</span>
             </div>
           </div>
         </div>
@@ -653,6 +684,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>

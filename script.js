@@ -75,8 +75,84 @@
       });
     });
   }
-  initAccordion('whyAccordion');
   initAccordion('faqAccordion');
+
+  // ===== Carousel edge fades + arrow state =====
+  document.querySelectorAll('.carousel').forEach(function (wrap) {
+    var track = wrap.querySelector('.carousel__track');
+    if (!track) return;
+    var btns = document.querySelectorAll('.carousel__btn[data-target="' + track.id + '"]');
+    function update() {
+      var max = track.scrollWidth - track.clientWidth;
+      var x = track.scrollLeft;
+      var atStart = x <= 2, atEnd = x >= max - 2;
+      wrap.classList.toggle('can-left', !atStart);
+      wrap.classList.toggle('can-right', !atEnd);
+      btns.forEach(function (b) {
+        var dir = Number(b.getAttribute('data-dir'));
+        b.setAttribute('aria-disabled', (dir < 0 ? atStart : atEnd) ? 'true' : 'false');
+      });
+    }
+    track.addEventListener('scroll', function () { window.requestAnimationFrame(update); }, { passive: true });
+    window.addEventListener('resize', update);
+    window.addEventListener('load', update);
+    update();
+  });
+
+  // ===== Why Choose Us: auto-rotating features =====
+  // Timing lives in CSS (--why-dur on .feats); the progress bar finishing advances the slide,
+  // so pausing the bar (hover / focus / off-screen / hidden tab) pauses the rotation too.
+  (function () {
+    var list = document.getElementById('whyFeatures');
+    if (!list) return;
+    var feats = list.querySelectorAll('.feat');
+    var slides = document.querySelectorAll('#whySlides .why__slide');
+    var counter = document.getElementById('whyCurrent');
+    var current = 0;
+
+    function show(i) {
+      current = (i + feats.length) % feats.length;
+      for (var k = 0; k < feats.length; k++) {
+        var on = k === current;
+        feats[k].classList.remove('is-active');
+        feats[k].setAttribute('aria-selected', on ? 'true' : 'false');
+        if (slides[k]) slides[k].classList.toggle('is-active', on);
+      }
+      void feats[current].offsetWidth; // restart the progress animation
+      feats[current].classList.add('is-active');
+      if (counter) counter.textContent = '0' + (current + 1);
+    }
+
+    feats.forEach(function (f, i) {
+      f.addEventListener('click', function () { show(i); });
+      var bar = f.querySelector('.feat__progress i');
+      if (bar) {
+        var next = function () { if (f.classList.contains('is-active')) show(current + 1); };
+        bar.addEventListener('animationend', next);
+        bar.addEventListener('webkitAnimationEnd', next);
+      }
+    });
+
+    var hover = false, focus = false, visible = !hasIO;
+    function sync() {
+      list.classList.toggle('is-paused', hover || focus || !visible || document.hidden || reduceMotion);
+    }
+    var media = document.querySelector('.why__media');
+    [list, media].forEach(function (el) {
+      if (!el) return;
+      el.addEventListener('mouseenter', function () { hover = true; sync(); });
+      el.addEventListener('mouseleave', function () { hover = false; sync(); });
+    });
+    list.addEventListener('focusin', function () { focus = true; sync(); });
+    list.addEventListener('focusout', function () { focus = false; sync(); });
+    document.addEventListener('visibilitychange', sync);
+    if (hasIO) {
+      new IntersectionObserver(function (entries) {
+        visible = entries[0].isIntersecting; sync();
+      }, { threshold: 0.35 }).observe(list);
+    }
+    sync();
+  })();
 
   // ===== Newsletter =====
   var newsForm = document.getElementById('newsForm');
