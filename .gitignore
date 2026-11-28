@@ -1,0 +1,15 @@
+# OS / editor
+.DS_Store
+.claude/
+
+# Original client assets — never publish (demo uses fictional branding)
+logo.png
+founder.png
+*.mov
+
+# Full-resolution originals — the site uses the optimized copies in assets/img/
+/*.avif
+/*.jpg
+/*.jpeg
+/*.png
+/*.webp

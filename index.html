@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f1d3d" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>Lumora Dental — Modern Multi-Speciality Dental Clinic | Demo by OpenDev</title>
+  <meta name="description" content="Lumora Dental is a fictional multi-speciality dental clinic — a demo website by OpenDev. Implants, clear aligners, root canals, smile makeovers & more." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230f1d3d'/%3E%3Ctext x='32' y='44' font-family='Arial' font-weight='700' font-size='34' text-anchor='middle' fill='%23c2a24c'%3EL%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css?v=5" />
+  <noscript><style>[data-reveal]{opacity:1!important;transform:none!important}.sr-word{opacity:1!important}</style></noscript>
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="top">
+    <div class="container nav__inner">
+      <a href="#top" class="nav__brand">
+        <span class="wordmark">Lumora<em>.</em><small>Dental</small></span>
+      </a>
+
+      <nav class="nav__links" id="navLinks">
+        <a href="#top">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#team">Doctors</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav__right">
+        <a href="tel:+15550102030" class="btn btn--primary nav__cta">Book Appointment</a>
+        <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <img class="hero__bg" src="assets/img/hero-image-1200.jpg" srcset="assets/img/hero-image-1200.jpg 1200w, assets/img/hero-image-2000.jpg 2000w" sizes="(max-width: 760px) 200vw, 100vw" alt="Smiling patient" fetchpriority="high" decoding="async" />
+    <div class="hero__overlay"></div>
+    <div class="container hero__inner">
+      <div class="hero__top" data-reveal>
+        <span class="hero__eyebrow">Multi-Speciality Dental Clinic · Your City</span>
+      </div>
+
+      <div class="hero__main">
+        <div class="hero__left">
+          <h1 class="hero__title" data-reveal data-reveal-delay="80">Smile Brightly,<br />Smile Confidently</h1>
+          <p class="hero__desc" data-reveal data-reveal-delay="160">
+            Expert dental care from your trusted neighbourhood clinic — exceptional
+            implants, clear aligners and smile makeovers delivered with comfort,
+            precision and compassion.
+          </p>
+          <div class="hero__tags" data-reveal data-reveal-delay="240">
+            <span>Implants</span>
+            <span>Aligners</span>
+            <span>Root Canal</span>
+            <span>Smile Design</span>
+            <span>Cleanings</span>
+          </div>
+        </div>
+
+        <div class="hero__rating glass" data-reveal data-reveal-delay="320">
+          <div class="hero__rating-num">4.9<sup>★</sup></div>
+          <div class="hero__rating-people">
+            <div class="avatars">
+              <img loading="lazy" decoding="async" src="assets/img/marvin-mckinney-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
+              <img loading="lazy" decoding="async" src="assets/img/miachel-h-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
+              <img loading="lazy" decoding="async" src="assets/img/esther-k-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
+              <span class="avatars__add" aria-hidden="true">+</span>
+            </div>
+            <span>Happy Patients</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT INTRO ============ -->
+  <section class="intro" id="about">
+    <div class="container intro__inner">
+      <img loading="lazy" decoding="async" class="intro__img intro__img--l" data-reveal src="assets/img/exceptional-dentist-for-you-image.jpg" alt="" />
+      <div class="intro__center">
+        <span class="pill" data-reveal>About Us</span>
+        <h2 class="intro__text" data-scroll-reveal>
+          We believe that every smile tells a story — and we're here to make you healthier,
+          brighter, and more confident. Whether you're visiting for a routine cleaning or a
+          complete smile transformation.
+        </h2>
+        <a href="#team" class="btn btn--primary btn--round" data-reveal>Learn More About Us</a>
+      </div>
+      <img loading="lazy" decoding="async" class="intro__img intro__img--r" data-reveal src="assets/img/your-smile-deserves-expert-care-image.jpg" alt="" />
+    </div>
+  </section>
+
+  <!-- ============ CORE VALUES ============ -->
+  <section class="values">
+    <div class="container values__grid">
+      <div class="values__cards" data-reveal-group>
+        <div class="vcard" data-reveal>
+          <div class="vcard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19.2 7.4c-1.5-1.8-4.1-2-5.7-.4L12 8.6l-1.5-1.6C8.9 5.4 6.3 5.6 4.8 7.4c-1.6 1.9-1 4.7 1 6.5l6.2 5.6 6.2-5.6c2-1.8 2.6-4.6 1-6.5Z"/></svg></div>
+          <h3>Compassionate &amp; Caring</h3>
+          <p>Kindness, empathy and respect — so you always feel safe in our chair.</p>
+        </div>
+        <div class="vcard" data-reveal>
+          <div class="vcard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 18h5"/><path d="M10 21h4"/><path d="M12 3a6 6 0 0 0-3.8 10.6c.6.5.8 1.1.9 1.9h5.8c.1-.8.3-1.4.9-1.9A6 6 0 0 0 12 3Z"/></svg></div>
+          <h3>Excellence &amp; Innovation</h3>
+          <p>We invest in intraoral scanners, digital smile design and ongoing learning.</p>
+        </div>
+        <div class="vcard" data-reveal>
+          <div class="vcard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="9.5" cy="8" r="3.3"/><path d="M4 19.5a5.5 5.5 0 0 1 11 0"/><path d="M16.5 11.5l1.8 1.8 3.2-3.6"/></svg></div>
+          <h3>Personalised &amp; Dedicated</h3>
+          <p>No two smiles are alike — neither are our treatment plans.</p>
+        </div>
+        <div class="vcard" data-reveal>
+          <div class="vcard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.4-3 7.5-7 8.9C8 18.5 5 15.4 5 11V6l7-3Z"/><path d="M9 11.8l2 2 4-4.2"/></svg></div>
+          <h3>Sincerity, Trust &amp; Integrity</h3>
+          <p>You'll always know what to expect, and exactly why.</p>
+        </div>
+      </div>
+      <div class="values__text">
+        <span class="pill" data-reveal>Core Values</span>
+        <h2 data-reveal>The Guiding Principles Behind Every Smile We Create</h2>
+        <p data-reveal>Everything we do is guided by principles that reflect our commitment to quality care, trust and patient well-being.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="services section--blue" id="services">
+    <div class="container">
+      <div class="services__head">
+        <div>
+          <span class="pill" data-reveal>Our Services</span>
+          <h2 data-reveal>Comprehensive Care for Every Stage of Your Smile</h2>
+        </div>
+        <div class="carousel__nav" data-reveal>
+          <button class="carousel__btn" data-target="servicesTrack" data-dir="-1" aria-label="Previous">←</button>
+          <button class="carousel__btn carousel__btn--filled" data-target="servicesTrack" data-dir="1" aria-label="Next">→</button>
+        </div>
+      </div>
+
+      <div class="carousel">
+        <div class="carousel__track" id="servicesTrack" data-reveal-group>
+          <article class="scard" data-reveal>
+            <div class="scard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M7.6 3.7C5.4 3.7 3.9 5.5 3.9 8.2c0 1.8.5 3.3 1 5.1.4 1.6.5 4.6 1.9 4.6 1.4 0 1-3.5 2.6-3.5s1.2 3.5 2.6 3.5c1.4 0 1.5-3 1.9-4.6.5-1.8 1-3.3 1-5.1 0-2.7-1.5-4.5-3.7-4.5-1 0-1.8.5-2.4 1-.6-.5-1.3-1-2.2-1Z"/></svg></div>
+            <h3>Dental Implants</h3>
+            <p>Advanced full-mouth guided implant surgery and complex sinus lifts.</p>
+            <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+            <img loading="lazy" decoding="async" src="assets/img/dental-implants-card-image.jpg" alt="Dental implants" />
+          </article>
+
+          <article class="scard" data-reveal>
+            <div class="scard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 14.5s1.4 2 4 2 4-2 4-2"/><path d="M9 9.5h.01M15 9.5h.01"/></svg></div>
+            <h3>Orthodontics &amp; Aligners</h3>
+            <p>Discreet clear aligner therapy for a straighter, more confident smile.</p>
+            <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+            <img loading="lazy" decoding="async" src="assets/img/orthodontic-aligners-image.jpg" alt="Clear aligners" />
+          </article>
+
+          <article class="scard" data-reveal>
+            <div class="scard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l1.7 4.6 4.6 1.7-4.6 1.7L12 16l-1.7-4.5L5.7 9.8l4.6-1.7L12 3.5Z"/><path d="M18.5 14.8l.7 1.9 1.9.7-1.9.7-.7 1.9-.7-1.9-1.9-.7 1.9-.7.7-1.9Z"/></svg></div>
+            <h3>Smile Makeover</h3>
+            <p>Cosmetic veneers, whitening and digital smile designing for a confident look.</p>
+            <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+            <img loading="lazy" decoding="async" src="assets/img/smile-makeover-image.jpg" alt="Smile makeover" />
+          </article>
+
+          <article class="scard" data-reveal>
+            <div class="scard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4v4a4 4 0 0 0 8 0V4"/><path d="M9 16a5 5 0 0 0 10 0v-1.4"/><circle cx="19" cy="12.5" r="2"/></svg></div>
+            <h3>Root Canal Therapy</h3>
+            <p>Painless, single-sitting root canals to save and restore natural teeth.</p>
+            <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+            <img loading="lazy" decoding="async" src="assets/img/root-canal-therapy-image.jpg" alt="Root canal therapy" />
+          </article>
+
+          <article class="scard" data-reveal>
+            <div class="scard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M19.1 4.9l-1.8 1.8M6.7 17.3l-1.8 1.8"/></svg></div>
+            <h3>Teeth Whitening</h3>
+            <p>Routine check-ups, cleaning and preventive care to keep your smile bright year-round.</p>
+            <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+            <img loading="lazy" decoding="async" src="assets/img/teeth-whitening-card-image.jpg" alt="Teeth whitening" />
+          </article>
+
+          <article class="scard" data-reveal>
+            <div class="scard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l2.5-7 5 14 2.5-7H21"/></svg></div>
+            <h3>Myofunctional Therapy</h3>
+            <p>Preventive treatment guiding jaw growth and breathing for younger patients.</p>
+            <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+            <img loading="lazy" decoding="async" src="assets/img/myofunctional-therapy-image.jpg" alt="Myofunctional therapy" />
+          </article>
+
+          <article class="scard" data-reveal>
+            <div class="scard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l9-9"/><path d="M11 9l6.5-6.5a2.1 2.1 0 0 1 3 3L14 12 11 9Z"/></svg></div>
+            <h3>Wisdom Tooth &amp; Surgery</h3>
+            <p>Surgical wisdom tooth extractions and routine general dentistry.</p>
+            <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+            <img loading="lazy" decoding="async" src="assets/img/wisdom-tooth-surgery-image.jpg" alt="Wisdom tooth surgery" />
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY CHOOSE US ============ -->
+  <section class="why">
+    <div class="container">
+      <div class="why__head">
+        <span class="pill" data-reveal>Choose Us</span>
+        <h2 data-reveal>Experience, Compassion, and Results You Can Trust</h2>
+        <p data-reveal>Our team is dedicated to delivering high-quality care in a comfortable, patient-first environment.</p>
+      </div>
+
+      <div class="why__grid">
+        <div class="accordion" id="whyAccordion" data-reveal>
+          <div class="acc__item is-open">
+            <button class="acc__head"><span class="acc__no">01</span><span class="acc__title">Patient-Centered Care</span></button>
+            <div class="acc__body"><p>We listen first. Every plan is built around your goals, comfort and budget.</p></div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__head"><span class="acc__no">02</span><span class="acc__title">Advanced Technology &amp; Expertise</span></button>
+            <div class="acc__body"><p>Intraoral scanners and digital smile design ensure precise, comfortable, long-lasting results delivered by skilled specialists.</p></div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__head"><span class="acc__no">03</span><span class="acc__title">Friendly, Welcoming Environment</span></button>
+            <div class="acc__body"><p>A calm, gentle clinic experience — especially reassuring for nervous patients and children.</p></div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__head"><span class="acc__no">04</span><span class="acc__title">Compassionate Care</span></button>
+            <div class="acc__body"><p>We treat every patient with kindness and attentive support, keeping you comfortable throughout.</p></div>
+          </div>
+          <div class="acc__item">
+            <button class="acc__head"><span class="acc__no">05</span><span class="acc__title">Experienced &amp; Caring Team</span></button>
+            <div class="acc__body"><p>Led by experienced specialists, our team combines expertise with a warm, gentle approach.</p></div>
+          </div>
+        </div>
+
+        <div class="why__media" data-reveal>
+          <img loading="lazy" decoding="async" src="assets/img/why-choose-us-image.jpg" alt="Dentist" />
+          <div class="why__badge">
+            <span class="why__badge-label">Trusted by</span>
+            <span class="why__badge-num">20k+</span>
+            <div class="why__badge-row">
+              <div class="avatars avatars--sm">
+                <img loading="lazy" decoding="async" src="assets/img/marvin-mckinney-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
+                <img loading="lazy" decoding="async" src="assets/img/miachel-h-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
+                <img loading="lazy" decoding="async" src="assets/img/esther-k-testimonial-image-avatar.jpg" alt="" width="80" height="80" />
+              </div>
+              <span>Happy Patients</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ NUMBERS ============ -->
+  <section class="numbers">
+    <div class="container">
+      <span class="pill" data-reveal>Numbers</span>
+      <h2 class="numbers__title" data-reveal>Our Impact By the Numbers with Transforming Smiles</h2>
+
+      <div class="numbers__list">
+        <div class="nrow" data-reveal>
+          <div class="nrow__label">Smiles<br />Transformed</div>
+          <div class="nrow__num" data-count="20000" data-suffix="+">0</div>
+          <div class="nrow__desc">Thousands of patients. Healthier, more confident smiles — through personalised care.</div>
+        </div>
+        <div class="nrow" data-reveal>
+          <div class="nrow__label">Years of<br />Expertise</div>
+          <div class="nrow__num" data-count="20" data-suffix="+">0</div>
+          <div class="nrow__desc">Backed by decades of combined expertise, our team delivers exceptional care.</div>
+        </div>
+        <div class="nrow" data-reveal>
+          <div class="nrow__label">Patient<br />Satisfaction</div>
+          <div class="nrow__num" data-count="4.9" data-suffix="★" data-decimals="1">0</div>
+          <div class="nrow__desc">Rated 4.9 out of 5 — our patients trust us because we listen, care and deliver.</div>
+        </div>
+        <div class="nrow" data-reveal>
+          <div class="nrow__label">Clinic<br />Locations</div>
+          <div class="nrow__num" data-count="2">0</div>
+          <div class="nrow__desc">Two conveniently located clinics across the city.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CASE STUDIES ============ -->
+  <section class="cases section--blue">
+    <div class="container">
+      <div class="cases__head">
+        <div>
+          <span class="pill" data-reveal>Case Study</span>
+          <h2 data-reveal>Smile Transformations That Matter for Everyone</h2>
+        </div>
+        <div class="carousel__nav" data-reveal>
+          <a href="#" class="btn btn--primary btn--round cases__seeall">See All Case Studies</a>
+        </div>
+      </div>
+
+      <div class="carousel">
+        <div class="carousel__track" id="casesTrack" data-reveal-group>
+          <article class="ccard" data-reveal>
+            <div class="ccard__top">
+              <div class="ccard__info">
+                <h3>Child-Friendly Cavity Care</h3>
+                <p><strong>Patient:</strong> Maibha T. (Age 8)</p>
+                <p><strong>Treatment:</strong> Cleaning + Cavity Treatment + Polishing</p>
+                <p><strong>Timeline:</strong> 3 Months</p>
+                <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+              </div>
+              <img loading="lazy" decoding="async" src="assets/img/child-friendly-cavity-care-image.jpg" alt="" />
+            </div>
+            <div class="ccard__stats">
+              <div><span>2+</span>Sittings</div>
+              <div><span>25%</span>Less Anxiety</div>
+              <div><span>9.9/10</span>Happiness</div>
+            </div>
+          </article>
+
+          <article class="ccard" data-reveal>
+            <div class="ccard__top">
+              <div class="ccard__info">
+                <h3>Implant Success Story</h3>
+                <p><strong>Patient:</strong> Sarah L. (Age 36)</p>
+                <p><strong>Treatment:</strong> Single Implant + Crown Placement</p>
+                <p><strong>Timeline:</strong> 10 Months</p>
+                <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+              </div>
+              <img loading="lazy" decoding="async" src="assets/img/implant-success-story-image.jpg" alt="" />
+            </div>
+            <div class="ccard__stats">
+              <div><span>4+</span>Visits</div>
+              <div><span>45%</span>Better Bite</div>
+              <div><span>8.7/10</span>Happiness</div>
+            </div>
+          </article>
+
+          <article class="ccard" data-reveal>
+            <div class="ccard__top">
+              <div class="ccard__info">
+                <h3>Full-Mouth Implantation</h3>
+                <p><strong>Patient:</strong> Mahmud R. (Age 60)</p>
+                <p><strong>Treatment:</strong> Guided Implants + Full Crown Set</p>
+                <p><strong>Timeline:</strong> 8 Months</p>
+                <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+              </div>
+              <img loading="lazy" decoding="async" src="assets/img/full-mouth-implantation-image.jpg" alt="" />
+            </div>
+            <div class="ccard__stats">
+              <div><span>6+</span>Visits</div>
+              <div><span>86%</span>Function</div>
+              <div><span>10/10</span>Happiness</div>
+            </div>
+          </article>
+
+          <article class="ccard" data-reveal>
+            <div class="ccard__top">
+              <div class="ccard__info">
+                <h3>Emergency Root Canal</h3>
+                <p><strong>Patient:</strong> Jayrd M. (Age 27)</p>
+                <p><strong>Treatment:</strong> Root Canal + Composite Build-Up</p>
+                <p><strong>Timeline:</strong> 3 Months</p>
+                <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+              </div>
+              <img loading="lazy" decoding="async" src="assets/img/emergency-root-canal-image.jpg" alt="" />
+            </div>
+            <div class="ccard__stats">
+              <div><span>2+</span>Visits</div>
+              <div><span>80%</span>Pain Relief</div>
+              <div><span>7.5/10</span>Happiness</div>
+            </div>
+          </article>
+
+          <article class="ccard" data-reveal>
+            <div class="ccard__top">
+              <div class="ccard__info">
+                <h3>Smile Makeover with Aligners</h3>
+                <p><strong>Patient:</strong> Ankita D. (Age 29)</p>
+                <p><strong>Treatment:</strong> Clear Aligners + Porcelain Veneers</p>
+                <p><strong>Timeline:</strong> 9 Months</p>
+                <a href="#" class="btn btn--primary btn--round btn--sm">View Details</a>
+              </div>
+              <img loading="lazy" decoding="async" src="assets/img/smile-makeover-with-aligners-image.jpg" alt="" />
+            </div>
+            <div class="ccard__stats">
+              <div><span>4+</span>Visits</div>
+              <div><span>80%</span>Alignment</div>
+              <div><span>8.9/10</span>Happiness</div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TEAM ============ -->
+  <section class="team" id="team">
+    <div class="container">
+      <div class="team__head">
+        <span class="pill" data-reveal>Our Team</span>
+        <h2 data-reveal>Our Experts in Oral Health</h2>
+        <p data-reveal>A dedicated team of professionals with one goal — your healthiest, happiest smile.</p>
+      </div>
+
+      <div class="team__grid" data-reveal-group>
+        <div class="tcard" data-reveal>
+          <img loading="lazy" decoding="async" src="assets/img/why-choose-us-image.jpg" alt="Dr. Alex Morgan" />
+          <div class="tcard__body">
+            <div>
+              <h3>Dr. Alex Morgan</h3>
+              <span>Implants &amp; Surgery</span>
+            </div>
+            <div class="tcard__socials"><a href="#">in</a><a href="#">𝕏</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="testi section--blue">
+    <div class="container">
+      <span class="pill" data-reveal>Testimonials</span>
+      <h2 class="testi__title" data-reveal>Happy Smiles, Happy Patients</h2>
+
+      <div class="testi__grid" data-reveal-group>
+        <article class="tquote tquote--feature" data-reveal>
+          <img loading="lazy" decoding="async" class="tquote__bg" src="assets/img/marvin-mckinney-testimonial-image.jpg" alt="" />
+          <div class="tquote__overlay">
+            <div class="tquote__name"><img loading="lazy" decoding="async" src="assets/img/marvin-mckinney-testimonial-image-avatar.jpg" alt="" width="80" height="80" /> Marvin M.</div>
+            <span class="tquote__mark">“</span>
+            <p>I was nervous at first, but Dr. Morgan explained everything clearly and the treatment was completely pain-free.</p>
+          </div>
+        </article>
+
+        <article class="tquote" data-reveal>
+          <div class="tquote__name"><img loading="lazy" decoding="async" src="assets/img/miachel-h-testimonial-image-avatar.jpg" alt="" width="80" height="80" /> Michael H.</div>
+          <span class="tquote__mark">“</span>
+          <p>After struggling for years with missing teeth, I can finally eat and speak comfortably. The team was so professional.</p>
+        </article>
+
+        <article class="tquote" data-reveal>
+          <div class="tquote__name"><img loading="lazy" decoding="async" src="assets/img/esther-k-testimonial-image-avatar.jpg" alt="" width="80" height="80" /> Esther K.</div>
+          <span class="tquote__mark">“</span>
+          <p>Absolutely thrilled with my results! The whole team made me feel at ease from the moment I walked in. I finally love my smile in photos!</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ARTICLES ============ -->
+  <section class="articles">
+    <div class="container">
+      <div class="articles__head">
+        <div>
+          <span class="pill" data-reveal>Articles</span>
+          <h2 data-reveal>Stories and Tips for a Healthier Smile</h2>
+        </div>
+        <a href="#" class="btn btn--primary btn--round" data-reveal>View All</a>
+      </div>
+
+      <div class="articles__grid" data-reveal-group>
+        <article class="acard" data-reveal>
+          <img loading="lazy" decoding="async" src="assets/img/case-study-one-image.jpg" alt="" />
+          <div class="acard__body">
+            <span class="acard__meta">Oral Health Tips · June 9, 2026</span>
+            <h3>What to Expect During Your First Orthodontic Consultation</h3>
+            <p>Thinking about straightening your smile? This guide walks you through what to expect at your first visit and how to prepare.</p>
+            <a href="#" class="btn btn--primary btn--round btn--sm">Read More</a>
+          </div>
+        </article>
+
+        <article class="acard" data-reveal>
+          <img loading="lazy" decoding="async" src="assets/img/case-study-two-image.jpg" alt="" />
+          <div class="acard__body">
+            <span class="acard__meta">Painless · June 9, 2026</span>
+            <h3>5 Simple Habits for a Healthier, Brighter Smile</h3>
+            <p>Your smile starts with daily care. Discover simple, dentist-approved habits to keep your teeth strong, clean and cavity-free.</p>
+            <a href="#" class="btn btn--primary btn--round btn--sm">Read More</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ PRICING ============ -->
+  <section class="pricing section--blue" id="pricing">
+    <div class="container pricing__inner">
+      <div class="pricing__intro">
+        <span class="pill" data-reveal>Pricing Plan</span>
+        <h2 data-reveal>Affordable Dental Care for Every Smile</h2>
+        <p data-reveal>Transparent pricing with no hidden costs — quality treatment that fits your budget.</p>
+      </div>
+
+      <div class="pricing__cards" data-reveal-group>
+        <article class="pcard" data-reveal>
+          <div class="pcard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9a2.1 2.1 0 0 0-3-3L5 17v3Z"/><path d="M14.5 6.5l3 3"/></svg></div>
+          <h3>Basic Care</h3>
+          <p class="pcard__for">Patients looking for regular maintenance.</p>
+          <div class="pcard__price">₹999 <span>/ visit</span></div>
+          <a href="tel:+15550102030" class="btn btn--primary btn--round">Get Started</a>
+          <ul class="pcard__list">
+            <li>Routine dental check-up</li>
+            <li>Professional cleaning</li>
+            <li>2 routine checks per year</li>
+            <li>Yearly pro cleaning</li>
+            <li>X-rays (as needed)</li>
+            <li>10% additional off</li>
+          </ul>
+        </article>
+
+        <article class="pcard pcard--featured" data-reveal>
+          <div class="pcard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5c3 3.8 6 6.4 6 9.8a6 6 0 0 1-12 0c0-3.4 3-6 6-9.8Z"/></svg></div>
+          <h3>Advanced Care</h3>
+          <p class="pcard__for">Those who want both care and cosmetics.</p>
+          <div class="pcard__price">₹4,999 <span>/ visit</span></div>
+          <a href="tel:+15550102030" class="btn btn--primary btn--round">Get Started</a>
+          <ul class="pcard__list">
+            <li>Everything in Basic Plan</li>
+            <li>2 yearly pro cleanings</li>
+            <li>X-rays &amp; diagnostic scans</li>
+            <li>Oral health consultation</li>
+            <li>20% off dental services</li>
+            <li>Emergency consultation</li>
+          </ul>
+        </article>
+
+        <article class="pcard" data-reveal>
+          <div class="pcard__icon"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l3 6-9 12L3 9l3-6Z"/><path d="M3 9h18M9 3 7 9l5 12 5-12-2-6"/></svg></div>
+          <h3>Premium Smile</h3>
+          <p class="pcard__for">Patients seeking complete smile transformation.</p>
+          <div class="pcard__price">₹9,999 <span>/ visit</span></div>
+          <a href="tel:+15550102030" class="btn btn--primary btn--round">Get Started</a>
+          <ul class="pcard__list">
+            <li>Everything in Advanced Care</li>
+            <li>Personalised treatment</li>
+            <li>Free teeth whitening</li>
+            <li>Digital smile design</li>
+            <li>Unlimited check-ups</li>
+            <li>1 cosmetic procedure</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="faq" id="faq">
+    <div class="container faq__inner">
+      <div class="faq__head">
+        <span class="pill" data-reveal>Frequently Asked</span>
+        <h2 data-reveal>Got Questions? We've Got Answers</h2>
+      </div>
+
+      <div class="accordion accordion--faq" id="faqAccordion" data-reveal>
+        <div class="acc__item">
+          <button class="acc__head"><span class="acc__title">Q: How often should I visit the dentist?</span><span class="acc__plus">+</span></button>
+          <div class="acc__body"><p>We recommend a routine check-up and cleaning every six months. Patients with implants, aligners or gum concerns may need more frequent visits.</p></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__head"><span class="acc__title">Q: Do you accept insurance or offer payment plans?</span><span class="acc__plus">+</span></button>
+          <div class="acc__body"><p>Yes — we offer transparent pricing and flexible payment options. Speak to our front desk at +1 (555) 010-2030 to discuss what works for you.</p></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__head"><span class="acc__title">Q: I'm nervous about dental visits. Can you help?</span><span class="acc__plus">+</span></button>
+          <div class="acc__body"><p>Absolutely. Our team is known for gentle, reassuring care — especially with anxious patients and children.</p></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__head"><span class="acc__title">Q: What treatments do you offer?</span><span class="acc__plus">+</span></button>
+          <div class="acc__body"><p>Dental implants, clear aligners, root canals, wisdom tooth surgery, cosmetic smile makeovers and myofunctional therapy — all under one roof.</p></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__head"><span class="acc__title">Q: Where are your clinics located?</span><span class="acc__plus">+</span></button>
+          <div class="acc__body"><p>Our main clinic is at 221 Example Avenue, Your City 100001, with a second location downtown.</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta section--blue">
+    <div class="container cta__inner">
+      <span class="pill" data-reveal>Talk to an Expert</span>
+      <div class="cta__cards" data-reveal-group>
+        <div class="cta__card" data-reveal><img loading="lazy" decoding="async" src="assets/img/your-smile-deserves-expert-care-image.jpg" alt="" /><span>Your Smile Deserves Expert Care</span></div>
+        <div class="cta__card" data-reveal><img loading="lazy" decoding="async" src="assets/img/exceptional-dentist-for-you-image.jpg" alt="" /><span>Exceptional Dentist for You</span></div>
+        <div class="cta__card" data-reveal><img loading="lazy" decoding="async" src="assets/img/lets-make-it-happen-together-image.jpg" alt="" /><span>Let's Make It Happen Together</span></div>
+      </div>
+      <h2 class="cta__title" data-scroll-reveal>Take the First Step Toward a Healthier, Brighter Smile — With Dental Care You Can Trust. Book your visit today</h2>
+      <a href="tel:+15550102030" class="btn btn--primary btn--round btn--lg" data-reveal>Talk to an Expert</a>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__news">
+        <h2>Subscribe to Our Newsletter</h2>
+        <form class="footer__form" id="newsForm">
+          <input type="email" placeholder="Enter your email address" required />
+          <button type="submit" class="btn btn--primary btn--round">Subscribe</button>
+        </form>
+      </div>
+
+      <div class="footer__main">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="wordmark">Lumora<em>.</em><small>Dental</small></span>
+          </div>
+          <p>Advanced technology, a caring team and modern treatments to keep your smile healthy for life. Book your consultation today — we're ready when you are.</p>
+          <p class="footer__contact">
+            221 Example Avenue, Suite 4, Your City 100001<br />
+            <a href="tel:+15550102030">+1 (555) 010-2030</a> · <a href="mailto:hello@lumora.example">hello@lumora.example</a><br />
+            Mon–Sat: 9:00 AM – 7:00 PM
+          </p>
+        </div>
+
+        <div class="footer__col">
+          <h4>Navigation</h4>
+          <a href="#top">Home</a>
+          <a href="#services">Services</a>
+          <a href="#team">Doctors</a>
+          <a href="#faq">FAQ</a>
+        </div>
+        <div class="footer__col">
+          <h4>Clinic</h4>
+          <a href="#about">About Us</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#services">Treatments</a>
+          <a href="tel:+15550102030">Appointment</a>
+        </div>
+        <div class="footer__col">
+          <h4>Locations</h4>
+          <a href="#">Main Clinic</a>
+          <a href="#">Downtown</a>
+          <a href="#">Get Directions</a>
+          <a href="#">Privacy</a>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© 2026 Lumora Dental · Demo website by OpenDev. All clinic details are fictional.</span>
+        <div class="footer__socials"><a href="#">f</a><a href="#">in</a><a href="#">𝕏</a><a href="#">◎</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=5"></script>
+</body>
+</html>
